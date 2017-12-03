@@ -14,4 +14,4 @@ Ensuite il suffit de lancer la commande :
 `python server.py`
 
 ## Client
-Il faut modifier la ligne `HOST = '127.0.0.1'` dans clients.py. Il faut remplacer l'addresse ip 127.0.0.1 par l'addresse du serveur
+Il faut modifier la ligne `HOST = '127.0.0.1'` dans clients.py : il faut remplacer l'addresse ip 127.0.0.1 par l'addresse du serveur
