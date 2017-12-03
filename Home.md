@@ -17,6 +17,6 @@ donc facilement accessible et parfaite pour apprendre le langage de programmatio
 
 * Busvelle Paul (paul.busvelle@gmail.com)
 
-* Dufoin Maxime (maxime.dufoin@gmail.com)
+* Dufoin Maxime (lanthroviel@gmail.com)
 
 * Lahaye Ludovic (ludovic.lahaye@gmail.com)
