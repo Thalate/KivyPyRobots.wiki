@@ -13,9 +13,9 @@ donc facilement accessible et parfaite pour apprendre le langage de programmatio
 
 ## **Auteurs**
 
-* Mattioli Pierre (mattioli.pierre@orange.fr)
+* Mattioli Pierre (xerip83@orange.fr)
 
-* Busvelle Paul (paul.busvelle@gmail.com)
+* Busvelle Paul (thalate.kani@gmail.com)
 
 * Dufoin Maxime (maxime.dufoin@etu.univ-amu.fr)
 
