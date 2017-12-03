@@ -10,4 +10,4 @@
 * Améliorer le système du 'backspace', c'est à dire que l'auto-complétion continue après que l'utilisateur décide d'effacer une lettre
 * Empêcher la ligne actuelle de devenir invisible après une erreur d'index ('IndexError') quand une lettre d'un mot à auto-compléter ne lui appartient pas
 * Réussir à auto-complété les mots avec un bouton dans l'interface graphique et non une lettre dans le clavier de l'interface mobile
-* Réussir à implémenter le code de l'auto-suggestion dans le code principale de l'application
+* Réussir à implémenter le code de l'auto-complétion dans le code principale de l'application
