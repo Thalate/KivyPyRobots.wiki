@@ -1,4 +1,4 @@
-## Utilisation de base**
+## **Utilisation de base**
 
 Utilisation basique de l'application...
 
