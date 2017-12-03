@@ -7,7 +7,8 @@
 ## **Serveur**
 * Implémenter un système de cryptage-décryptage pour envoyer une version crypté des mots de passe et les déchiffrer à l'arrivée.
 
-## **Client**
+## **Interface**
 
-* Tester fréquemment votre programme sur un téléphone a causes de réactions différentes au PC.
+* Tester fréquemment votre programme sur un téléphone a causes de réactions différentes au lancement ordinateur.
+* Essayer d'utiliser uniquement des tailles et positionnement relatives.
 * Essayer d'adapter les variables "globales."
