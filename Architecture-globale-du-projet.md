@@ -22,4 +22,4 @@ clients.py contient tout ce qu'il pour la liaison client-serveur, y compris l'ad
 
 [[/images/interface_combat.png]]
 [[/images/interface_boutique.png]]
-[[/images/inerface_de_combat.png]]
+[[/images/interface_de_combat.png]]
