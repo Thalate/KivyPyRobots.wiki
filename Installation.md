@@ -12,7 +12,7 @@ Tout programme utilisé par Kivy Launcher doit contenir un fichier android.txt e
 
 ### Serveur
 
-Il faut tout d'abord lancer le script `init.sh` qui crée la base de donnée.
+Il faut tout d'abord lancer le script `init.sh` du dossier Serveur qui crée la base de donnée.
 Ensuite il suffit de lancer la commande :
 
 `python server.py`
