@@ -1,8 +1,5 @@
-### " Conseils​ ​ à ​ ​ qui​ ​ voudrait​ ​ effectuer​ ​ ces​ ​ évolutions​ ​
+## **Auto-complétion**
 
-## Auto-complétion
-
-* S'aider de la documentation Kivy sur les fenêtres de texte ([TextInput()](https://kivy.readthedocs.io/en/latest/_modules/kivy/uix/textinput.html))
-* Savoir bien utiliser les classes
-* Avoir compris le système d'auto-suggestion
-* Avoir compris la fonction permettant l'auto-complétion du mot (keyboard_on_key_down())
+* S'aider de la documentation Kivy sur les fenêtres de texte ([kivy.uix.textinput](https://kivy.readthedocs.io/en/latest/_modules/kivy/uix/textinput.html))
+* Avoir compris le système d'auto-suggestion (avec 'self.root.suggestion_text')
+* Avoir compris comment est faite la fonction permettant l'auto-complétion du mot (fonction keyboard_on_key_down())
