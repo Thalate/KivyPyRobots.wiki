@@ -4,5 +4,5 @@
 * Avoir compris le système d'auto-suggestion (avec 'self.root.suggestion_text')
 * Avoir compris comment est faite la fonction permettant l'auto-complétion du mot (fonction keyboard_on_key_down())
 
-## **Server**
-* Implementer un system de cryptage-décryptage pour envoyer une version crypté des mots de passe et les déchiffrer a l'arrivée.
+## **Serveur**
+* Implémenter un système de cryptage-décryptage pour envoyer une version crypté des mots de passe et les déchiffrer à l'arrivée.
