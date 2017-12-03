@@ -7,7 +7,7 @@ Kivy Launcher est un lanceur d'application générique Kivy disponible gratuitem
 Il suffit de le télécharger sur Google Play.
 Une fois ceci fait, créer un dossier nommé "Kivy" dans votre dossier de base de téléphone (ou se situe les dossiers Download,Pictures,DCIM...), et déplacer le dossier du programme dedans.
 
-Tout programme utilisé par Kivy Launcher doit contenir un fichier android.txt et avoir son fichier principal nommé "main.py".
+Tout programme utilisé par Kivy Launcher doit contenir un fichier `android.txt` et avoir son fichier principal doit être nommé "main.py".
 
 
 ### Serveur
