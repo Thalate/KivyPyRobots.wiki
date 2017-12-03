@@ -1,6 +1,5 @@
 ## **Utilisation de l'application**
 
-Tutoriel:
 ASSUREZ VOUS D'AVOIR UN FICHIER 'combat.txt' AVEC VOTRE SCRIPT DANS LE DOSSIER DU JEU.
 
 Lancer l'application, si l'application ne se lance pas (bloquée sur l'icone kivy launcher) verifier l'addresse et le port en en tête du fichier clients.py. 
@@ -26,5 +25,7 @@ N'oubliez pas d'équiper ensuite votre achat dans l'onglet approprié.
 ## **format des fichiers de configuration**
 
 clients.py contient l'addresse et le port du serveur auquel il doit se connecter en en-tête
+
 combat.txt est le fichier script python utilisé par votre tank pour combattre.
+
 backend/robotserver.py de la partie réseau contient l'addresse d'écoute du serveur.
