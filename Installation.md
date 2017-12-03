@@ -11,7 +11,7 @@ Tout programme utilisé par Kivy Launcher doit contenir un fichier `android.txt`
 
 
 ### Serveur
-
+Le serveur doit être lancé depuis un ordinateur:
 Il faut tout d'abord lancer le script `init.sh` du dossier Serveur qui crée la base de donnée.
 Ensuite il suffit de lancer la commande :
 
