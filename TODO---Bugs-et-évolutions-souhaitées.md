@@ -1,6 +1,6 @@
 ## General:
 
-* Modulariser toutes
+* Modulariser toutes les fonctions de l'interface en fichiers séparés (groupe de code séparé par des ###)
 
 ## Serveur
 
