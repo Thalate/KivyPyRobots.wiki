@@ -1,11 +1,11 @@
-# **Utilisation de base**
+## Utilisation de base**
 
 Utilisation basique de l'application...
 
-# **Utilisation avancée**
+## **Utilisation avancée**
 
 utilisation avancée de l'application...
 
-# **format des fichiers de configuration**
+## **format des fichiers de configuration**
 
 format des fichiers de configuration...
