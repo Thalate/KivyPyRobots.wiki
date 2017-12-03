@@ -13,5 +13,7 @@ Ensuite il suffit de lancer la commande :
 
 `python server.py`
 
+Il peut être necesaire pour permettre au serveur de communiquer avec internet de modifier les paramètre du routeur en lui indiquant de renvoyer les communication qu'il recoit sur le port 2006 vers la machine hôte du serveur sur le port 2006
+
 ## Client
 Il faut modifier la ligne `HOST = '127.0.0.1'` dans clients.py : il faut remplacer l'addresse ip 127.0.0.1 par l'addresse du serveur
