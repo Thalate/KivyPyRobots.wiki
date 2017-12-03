@@ -8,7 +8,7 @@ Il suffit de le télécharger et de lancer l'application avec.
 
 
 ### Serveur
-Il faut tout d'abord lancer le scripte init.sh.
+Il faut tout d'abord lancer le scripte `init.sh`.
 Ensuite il suffit de lancer la commande :
 
 `python server.py`
