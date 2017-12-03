@@ -1,1 +1,0 @@
-### Conseil pour un M1 novice qui voudrait reprendre le code
