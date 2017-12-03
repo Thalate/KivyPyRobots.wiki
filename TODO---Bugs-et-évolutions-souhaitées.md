@@ -18,4 +18,4 @@
 * L'affichage de combat est une version approximative à une taille de fenêtre générale aux téléphones. Elle peux ne pas afficher correctement sur un trés grand écran.
 
 ## Inventaire/Boutique
-* Changer l'icone inventaire/boutique bloquée en un bouton générique.
+* Changer les icone inventaire/boutique d'objets non/déjà acheté en une icone générique.
