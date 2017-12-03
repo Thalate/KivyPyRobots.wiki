@@ -11,4 +11,4 @@
 
 * Tester fréquemment votre programme sur un téléphone a causes de réactions différentes au lancement ordinateur.
 * Essayer d'utiliser uniquement des tailles et positionnement relatives.
-* Essayer d'adapter les variables "globales."
+* Essayer d'adapter les variables "globales." d'une meilleure facon.
