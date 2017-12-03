@@ -1,12 +1,21 @@
-Serveur/client
+Le projet est divisé en deux parties distincte: La partie réseau (Serveur) et la partie interface (Projet).
 
-Auto-completion/auto-suggestion (incomplete)
+La partie Réseau est divisée en 3 principaux fichiers
+- Server.py configure django
+- backend/RobotsServer.py contient le code du serveur en lui même.
+- backend/game/games.py contient la fonction d'execution.
 
-Interface :Accueil, Editeur de code, Inventaire, Boutique. 
 
+La partie interface est divisées en plusieurs fichiers .kv
 
-##  UML ??
+Les fichiers Acceuil/boutique/inventaire/PagedeCode .kv contiennent le frontend, cad toute la partie visible de l'interface tel que le positionnement et l'affichage.
 
-##  Image??
+tank.kv est utilisée uniquement par le programme de combat pour afficher le combat des tanks.
+
+main.py contient toute la partie backend, toutes les fonctions appelée par le programme.
+
+database.py est juste utilisée pour faciliter le programme de connection.
+
+clients.py contient tout ce qu'il pour la liaison client-serveur, y compris l'addresse pour se connecter au serveur a personnaliser.
 
 ##  Capture??
