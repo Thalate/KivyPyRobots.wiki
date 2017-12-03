@@ -11,3 +11,13 @@ Elle nous sera d’une grande aide pour la réussite de ce projet.
 L'application fait fonctionner le programme PyRobot existant sur plateforme mobile en utilisant Kivy, et comporte une auto-complétion des commandes pour compenser l’absence de clavier.
 Etant donné que de nos jours, certaines personnes ne possèdent toujours pas d’ordinateur, en comparaison aux plateformes mobiles notamment des téléphones portable qui sont indispensables à la vie courante, cette application est 
 donc facilement accessible et parfaite pour apprendre le langage de programmation aux débutants.
+
+## **Auteurs**
+
+* Mattioli Pierre (mattioli.pierre@orange.fr)
+
+* Busvelle Paul (paul.busvelle@gmail.com)
+
+* Dufoin Maxime (maxime.dufoin@gmail.com)
+
+* Lahaye Ludovic (ludovic.lahaye@gmail.com)
