@@ -12,7 +12,7 @@ Les fichiers Acceuil/boutique/inventaire/PagedeCode .kv contiennent le frontend,
 
 tank.kv est utilisée uniquement par le programme de combat pour afficher le combat des tanks.
 
-main.py contient toute la partie backend, toutes les fonctions appelée par le programme.
+main.py contient toute la partie backend, toutes les fonctions appelée par le programme. Malheureusement nous n'avons pas réussis a coordonner les variables entre elles dans les modules différent ce qui a résulté en un seul programme main monstrueux.
 
 database.py est juste utilisée pour faciliter le programme de connection.
 
