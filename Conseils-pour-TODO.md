@@ -6,3 +6,9 @@
 
 ## **Serveur**
 * Implémenter un système de cryptage-décryptage pour envoyer une version crypté des mots de passe et les déchiffrer à l'arrivée.
+
+## **Client**
+
+* Tester fréquemment votre programme sur un téléphone a causes de réactions différentes au PC.
+* Essayer d'adapter les variables "globales."
+* Ajouter des Objets différents à l'inventaire/boutique.
