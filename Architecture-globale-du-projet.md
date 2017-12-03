@@ -18,4 +18,8 @@ database.py est juste utilisée pour faciliter le programme de connection.
 
 clients.py contient tout ce qu'il pour la liaison client-serveur, y compris l'addresse pour se connecter au serveur a personnaliser.
 
-##  Capture??
+##  Capture
+
+[[/images/interface_combat.png]]
+[[/images/interface_boutique]]
+[[/images/inerface_de_combat]]
