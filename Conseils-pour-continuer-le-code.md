@@ -1,3 +1,0 @@
-### " Conseils​ ​ à ​ ​ qui​ ​ voudrait​ ​ effectuer​ ​ ces​ ​ évolutions​ ​ (Ex:​ ​ "Comment​ ​ faire
-### évoluer​ ​ la​ ​ GUI?":​ ​ où​ ​ on​ ​ explique​ ​ qu'elle​ ​ est​ ​ indépendante​ ​ du​ ​ reste,​ ​ juste
-### interfacée​ ​ de​ ​ telle​ ​ ou​ ​ telle​ ​ façon...
