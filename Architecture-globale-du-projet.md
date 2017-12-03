@@ -1,8 +1,8 @@
 Serveur/client
 
-Auto-completion/auto-suggestion
+Auto-completion/auto-suggestion (incomplete)
 
-interface : boutique, accueil, editeur de code, inventaire
+Interface :Accueil, Editeur de code, Inventaire, Boutique. 
 
 
 ##  UML ??
