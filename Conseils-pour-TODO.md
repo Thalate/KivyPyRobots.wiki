@@ -11,4 +11,3 @@
 
 * Tester fréquemment votre programme sur un téléphone a causes de réactions différentes au PC.
 * Essayer d'adapter les variables "globales."
-* Ajouter des Objets différents à l'inventaire/boutique.
