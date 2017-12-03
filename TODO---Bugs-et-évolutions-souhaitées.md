@@ -19,3 +19,4 @@
 
 ## Inventaire/Boutique
 * Changer les icone inventaire/boutique d'objets non/déjà acheté en une icone générique.
+* Ajouter des Objets différents à l'inventaire/boutique. (les coordonner avec le serveur.)
